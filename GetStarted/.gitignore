@@ -1,0 +1,13 @@
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+
+# NuGet Packages
+*.nupkg
+packages/
